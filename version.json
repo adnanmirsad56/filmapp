@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "7.5",
+  "versionCode": 67,
+  "versionName": "7.6",
   "url": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp.apk",
-  "notes": "Chrome sekmesi, GeckoView ve WebView secimi. Chrome sekmesinden carpiyla onceki moda donus. GeckoView ve Chrome sekmesinde Son Izlenenler ve kaldigin yerden devam. YouTube TV kumanda/geri koprusu, ana ekran carousel ve TV kumanda iyilestirmeleri."
+  "notes": "GeckoView tam ozellik esitligi (otomatik tam ekran, onceki/sonraki bolum, otomatik oynatma, sahne isaretleme, 18+ uyari, video boyutlandirma, TV odak, tani gostergesi). Ana ekran kaydirma konumu koruma. Yeni ayarlar: oynatma hizi (1x-2x), altyazi boyutu, .txt site ice/disa aktar, tarayici onbellegi temizleme ve guncel motor siralamasi."
 }
