@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "7.6",
+  "versionCode": 68,
+  "versionName": "7.7",
   "url": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp.apk",
-  "notes": "GeckoView tam ozellik esitligi (otomatik tam ekran, onceki/sonraki bolum, otomatik oynatma, sahne isaretleme, 18+ uyari, video boyutlandirma, TV odak, tani gostergesi). Ana ekran kaydirma konumu koruma. Yeni ayarlar: oynatma hizi (1x-2x), altyazi boyutu, .txt site ice/disa aktar, tarayici onbellegi temizleme ve guncel motor siralamasi."
+  "notes": "Evrensel APK (hem 32-bit Android TV/Box hem 64-bit telefon uyumlu) ve R8 kod/kaynak sikistirmasi. GeckoView tam ozellik esitligi, oynatma hizi (1x-2x), altyazi boyutu, .txt site ice/disa aktar ve tarayici onbellegi temizleme."
 }
