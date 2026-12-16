@@ -1,6 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "7.7",
-  "url": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp.apk",
-  "notes": "Evrensel APK (hem 32-bit Android TV/Box hem 64-bit telefon uyumlu) ve R8 kod/kaynak sikistirmasi. GeckoView tam ozellik esitligi, oynatma hizi (1x-2x), altyazi boyutu, .txt site ice/disa aktar ve tarayici onbellegi temizleme."
+  "versionCode": 69,
+  "versionName": "7.8",
+  "url": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-mobil.apk",
+  "urlMobil": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-mobil.apk",
+  "urlTv": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-tv.apk",
+  "notes": "APK mimariye gore ikiye ayrildi: mobil (64-bit telefon/tablet) ve tv (32-bit Android TV kutusu). Her APK yalniz kendi mimarisinin GeckoView kutuphanelerini tasir ve kurulumda bunlar diske ayrica acilmaz; cihazda gereken yer yaklasik yariya indi. Dar depolamali TV kutularindaki 'yuklenemedi' hatasi bu yuzden olusuyordu. Guncelleme denetimi artik cihazin mimarisine uyan dosyayi indirir."
 }
