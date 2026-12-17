@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "7.8",
+  "versionCode": 70,
+  "versionName": "7.9",
   "url": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-mobil.apk",
   "urlMobil": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-mobil.apk",
   "urlTv": "https://github.com/adnanmirsad56/filmapp/releases/latest/download/FilmApp-tv.apk",
-  "notes": "APK mimariye gore ikiye ayrildi: mobil (64-bit telefon/tablet) ve tv (32-bit Android TV kutusu). Her APK yalniz kendi mimarisinin GeckoView kutuphanelerini tasir ve kurulumda bunlar diske ayrica acilmaz; cihazda gereken yer yaklasik yariya indi. Dar depolamali TV kutularindaki 'yuklenemedi' hatasi bu yuzden olusuyordu. Guncelleme denetimi artik cihazin mimarisine uyan dosyayi indirir."
+  "notes": "TV kutusunda yavaslik ve donma duzeltmeleri. Acilista reklam filtresi ayristirmasi ertelendi ve arka plan onceligine alindi; ana ekranin ilk acilista donmasi giderildi. Dar bellekli cihazlarda (2 GB RAM ve alti, TV kutulari) izleme listeleri atlaniyor, reklam engelleme karsiti koruma korunuyor; Ayarlardan 'Dar bellekte de tum listeler' ile kapatilabilir. GeckoView izleme korumasi STRICT yerine DEFAULT. Tarayici motoru GeckoView 140'tan 162'ye yukseltildi."
 }
